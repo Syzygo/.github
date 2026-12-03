@@ -1,0 +1,18 @@
+# Environment & Secrets (ZERO TOLERANCE - Capstone Playbook)
+.env
+.env.*
+!.env.example
+*secret*
+*credential*
+data_sensitive*
+_private_data/
+*laporan_pelanggan*
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+_private_*
+
