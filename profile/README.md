@@ -18,6 +18,14 @@ Welcome to the central GitHub Organization of Team Syzygo for the Asah 2026 Caps
 
 This organization houses the codebase and solution ecosystem created to empower Fun Fun Ice Cream and Beverage —a fast-growing culinary micro, small, and medium enterprise (UMKM) operating across multiple physical branches in Indonesia. 
 
+# 📦 Repositories
+
+| Repository | Stack | Description |
+|---|---|---|
+| [`Syzygo/web-app`](https://github.com/Syzygo/web-app) | React, TypeScript, Express, Prisma, PostgreSQL | Full-stack POS, inventory & waste tracking, weekly budgeting, procurement, and RBAC operational dashboard. |
+| [`Syzygo/ai-service`](https://github.com/Syzygo/ai-service) | Python 3.12, FastAPI, scikit-learn, pgvector | Unified AI & DS inference service: Intent & Waste classifiers, AI Ops Copilot with guardrails & Hybrid RAG, Receipt OCR, Voice STT, and DS endpoints. |
+| [`Syzygo/data-analytics`](https://github.com/Syzygo/data-analytics) | Python 3.12, pandas, Pandera, scikit-learn, Jupyter | End-to-end ETL, MSME Excel formula audit, EDA, 7-day demand forecasting, anomaly detection, and anonymized analytics exports. |
+
 # 👥 Meet the Team
 
 <table>
