@@ -98,7 +98,7 @@ Special thanks to the parties that supported our capstone journey:
 
 # 📜 License
 
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPLv3)**; see the [LICENSE](./LICENSE) file for full details.
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPLv3)**; see the [LICENSE](https://github.com/Syzygo/.github/blob/main/LICENSE) file for full details.
 
 # ⚠️ Disclaimer
 
